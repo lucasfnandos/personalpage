@@ -1,0 +1,423 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans';
+}
+
+/** Boot CSS **/
+.center{
+    max-width: 1280px;
+    padding: 0 2%;
+    margin: 0 auto;
+}
+
+.left{
+    float: left;
+}
+
+.right{
+    float: right;
+}
+
+.w25{
+    width: 25%;
+    padding: 0 10px;
+}
+
+.w33{
+    width: 33.33%;
+    padding: 0 10px;
+}
+
+.w50{
+    padding: 0 10px;
+    width: 50%;
+}
+
+.clear{
+    clear: both;
+}
+
+/** Style **/
+
+
+img{
+    width: 100%;
+}
+
+header{
+    padding:20px 0;
+    background-color: #f7f7f7;
+}
+
+header .logo{
+    font-size: 25px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+header .logo a{
+    text-decoration: none;
+    color:  rgb(0, 0, 0);
+}
+
+.mobile{
+    display: none;
+}
+
+nav.desktop ul{
+    position: relative;
+    top: 6px;
+    list-style-type: none;
+}
+
+nav.desktop li{
+    text-transform: uppercase;
+    display: inline-block;
+    font-size: 15px;
+    padding: 0 15px;
+    font-weight: 300;
+}
+
+nav.desktop a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+nav.desktop a:hover{
+    text-decoration: underline;
+}
+
+section.header-container {
+    width: 100%;
+    background: linear-gradient(220deg, #f7f7f7, #ffffff);
+    position: relative;
+
+  /* Geometria no bottom */
+  clip-path: polygon(30% 0%, 70% 0%, 100% 0, 100% 78%, 66% 85%, 30% 100%, 0 83%, 0 0);
+}
+
+.header-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1/1;
+}
+
+.header-text h1{
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    color: #444;
+}
+
+.banner-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    aspect-ratio: 1/1;
+    padding: 5px;
+    overflow: hidden; /* garante que nada ultrapasse o container height: 600px; */
+}
+
+.banner-single {
+    height: 100%;
+    background-size: contain; /* imagem sem cortar */
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    z-index: 1; /* fica acima das formas */
+}
+
+.bg-shape {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0; /* formas ficam atrás da imagem */
+}
+
+section.estrategia{
+    padding:30px 0;
+}
+
+section.estrategia h2{
+    font-size: 25px;
+    font-weight: 400;
+    color: #444;
+}
+
+section.estrategia p{
+    font-size: 18px;
+    color: #444;
+    margin-top: 10px;
+}
+
+section.estrategia .estrategia-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 300px;
+}
+
+.whatsapp-button {
+    padding: 15px;
+}
+
+.whatsapp-button a {
+    display: block;          /* vira um bloco, quebra linha sozinho */
+    width: auto;             /* ocupa 100% do espaço da div pai */
+    padding: 15px 15px;           /* altura do botão */
+    font-size: 20px;
+    font-weight: 500;
+    background: #25D366;     /* verde WhatsApp */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;  /* inclui padding no cálculo da largura*/
+    text-decoration: none;
+    transition: none !important;
+    transform: none !important;
+}
+
+
+section.negocios{
+    padding:40px 0;
+    background-color: #fafafa;
+}
+
+section.negocios h2.title{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 300;
+    color: #444;
+}
+
+.box-negocio{
+    margin: 30px 0;
+    text-align: center;
+}
+
+.box-negocio h3{
+    font-size: 40px;
+    color: #444;
+}
+
+.box-negocio h4{
+    font-size: 25px;
+    font-weight: 300;
+    color: #444;
+}
+
+.box-negocio p{
+    font-size: 17px;
+    color: #444;
+    margin-top: 10px;
+}
+
+section.artigo{
+    padding: 40px 0;
+}
+
+.artigo-header h1{
+    text-align: center;
+    font-size: 35px;
+    font-weight: 350;
+    color: #444;
+}
+
+.artigo-text p{
+    font-size: 19px;
+    color: #444;
+    line-height: 1.7;
+}
+
+section.extras{
+    padding: 40px 0;
+    background-color: #e1e1e1;
+}
+
+.contato-container,.servicos-container{
+    padding: 0 50px;
+
+}
+
+section.extras .title{
+    color: #444;
+    font-size: 25px;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.contato-single{
+    padding: 15px 0;
+    border-bottom: 1px solid #444;
+}
+
+.contato-single p{
+    font-weight: 400;
+    margin-top: 5px;
+    text-decoration: none;
+}
+
+.contato-single i{
+    font-size: 30px;
+    padding: 0 3px;
+}
+
+.contato-single a{
+    font-size: 20px;
+    padding: 0 3px;
+    margin-left: 5px;
+    text-decoration: none;
+    color: #444;
+}
+
+.servicos ul{
+    margin: 25px 0;
+}
+
+.servicos li{
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.servicos-container p{
+    font-size: 18px;
+}
+
+footer{
+    background-color: #f7f7f7;
+    padding: 20px 0;
+}
+
+footer p{
+    color: #444;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+}
+
+footer.stdfoot{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+section.error404{
+    padding: 40px 0;
+}
+section.error404 h2{
+    text-align: center;
+    font-weight: 400;
+    color: #444;
+}
+
+
+@media screen and (max-width: 900px) {
+    .header-text h1 {
+        font-size: 35px;
+    }
+}
+
+
+@media screen and (max-width: 750px){
+    img{
+        float: none !important;
+        display: block;
+        margin: 0 auto;
+        max-width: 330px;
+    }
+    .w25{
+        padding: 20px;
+        width: 100%;
+    }
+    .w50{
+        padding: 20px;
+        width: 100%;
+    }
+    .w33{
+        padding: 20px;
+        width: 100%;
+    }
+    section.header-container {
+        display: block;
+        clip-path: polygon(0 0, 100% 0, 100% 85%, 76% 100%, 67% 88%, 0 88%);
+        background: linear-gradient( #f7f7f7, #eee );
+    }
+    .header-text {
+        height: 150px;
+        width: 100%;
+    }
+    section.banner-container {
+        height: 250px;
+        width: 100%;
+    }
+    section.estrategia {
+        padding-top: 0;
+    }
+    section.estrategia .center {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .estrategia-text {
+        height: 200px;
+    }
+
+}
+
+@media screen and (max-width: 700px){
+    nav.desktop{
+        display: none;
+    }
+    nav.mobile{
+        display: block;
+    }
+    .botao-menu-mobile{
+        font-size: 24px;
+        cursor: pointer;
+        color: #222;
+        padding-right: 10px;
+    }
+    nav.mobile ul{
+        top: 55px;
+        z-index: 3;
+        position: absolute;
+        left: 0;
+        width: 100%;
+        display: none;
+        text-align: center;
+    }
+    nav.mobile li{
+        font-weight: 300;
+        width: 100%;
+        display: block;
+        background-color: white;
+        border-bottom: 1px solid #ccc;
+        font-size: 15px;
+        padding: 8px 0;
+    }
+    nav.mobile a{
+        display: block;
+        color: #444;
+        text-decoration: none;
+    }
+    .box-negocio{
+        margin: 0;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .header-text h1{
+        font-size: 25px;
+    }
+}
