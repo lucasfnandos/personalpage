@@ -21,13 +21,3 @@ if($('target').length > 0){
     var divScroll = $(elemento).offset().top;
     $('html, body').animate({scrollTop:divScroll},1500);
 }
-
-loadDinam();
-function loadDinam(){
-    $('[realtime]').click(function(){
-        var pagina = $(this).attr('realtime');
-        //carregar pagina buscando na pasta
-        $('.container-principal').load(include_path+pagina+'.php');
-        return false;
-    })
-}
